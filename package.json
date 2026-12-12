@@ -1,0 +1,41 @@
+{
+  "name": "aestwave-ube-theme",
+  "displayName": "Aestwave Ube Theme",
+  "description": "A sweet halo-halo inspired VS Code theme — ube purple, leche flan gold, pandan green and soft pink on a deep plum background.",
+  "version": "0.0.1",
+  "publisher": "AmelitaDelaTorre",
+    "repository": {
+  "type": "git",
+  "url": "https://github.com/aemiedev/aestwave-ube-theme"
+},
+  "icon": "images/icon.png",
+  "author": {
+    "name": "Amelita Dela Torre"
+  },
+  "engines": {
+    "vscode": "^1.60.0"
+  },
+  "categories": ["Themes"],
+  "keywords": [
+    "theme",
+    "ube",
+    "halo-halo",
+    "filipino",
+    "purple",
+    "pink",
+    "gold",
+    "green",
+    "cozy",
+    "dark theme"
+  ],
+  "contributes": {
+    "themes": [
+      {
+        "label": "Aestwave Ube",
+        "uiTheme": "vs-dark",
+        "path": "./themes/ube-dark-color-theme.json"
+      }
+    ]
+  },
+  "pricing": "Free"
+}
